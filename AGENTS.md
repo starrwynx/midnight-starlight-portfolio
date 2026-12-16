@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- All site content (texts, links, skills, projects, form messages) lives in `src/data/portfolio.ts`; components never hard-code copy. Why: the owner edits content in one place.
+- Each page section is its own component in `src/components/portfolio/`, composed in `src/routes/index.tsx`. Why: the owner asked for clean, componentized React.
+- Contact form rules live in `src/lib/contact-form.ts` (tested in `src/test/contact-form.test.ts`); the form sends nothing anywhere. Why: explicit owner request.
